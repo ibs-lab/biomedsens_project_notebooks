@@ -15,6 +15,7 @@ accelerometer), using real example recordings.
 | `06_moving_average_median` | Moving average vs. median filter |
 | `07_savitzky_golay` | Savitzky–Golay smoothing and derivatives |
 | `08_imu_preprocessing` | Preprocessing chest accelerometer data from the EmoWear dataset |
+| `09_neurokit_features` | Using neurokit to extract features from time series |
 
 Shared helpers (file reader, plot style) are in `biosignal.py`. The notebooks import it from the project folder,
 so start Jupyter from the project folder or from `notebooks/`.
